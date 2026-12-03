@@ -116,7 +116,7 @@ Resultados en **dev** (157 preguntas) con `qwen2.5:3b-instruct-q4_K_M` y `temper
 | Sin RAG · chain-of-thought con abstención · texto | **0,255** | **0,309** | **0,134** | **0,116** | **0,227** | 0,957 | **0,444** | 0,516 | 4,15 | 187 |
 | Sin RAG · zero-shot con abstención · estructurada | 0,217 | 0,238 | 0,082 | 0,080 | 0,091 | 1,000 | 0,326 | 0,248 | 0,68 | 149 |
 
-**Sin recuperación.**
+**Sin recuperación.** 
 - **Conocimiento interno insuficiente:** el modelo acierta como mucho el 11,6 % de las preguntas *internal*. Ningún prompt lo mejora: los datos concretos de Wikipedia no están en un modelo de 3B, lo que motiva la recuperación.
 - **Abstención (zero-shot):** sin instrucciones de abstención responde al 96 % de las preguntas e inventa respuestas incluso para entradas sin contenido. Al permitirle abstenerse detecta el 100 % de las preguntas sin respuesta, pero se vuelve excesivamente conservador (cobertura 0,38 frente a 0,85 ideal) y renuncia a 5 respuestas correctas. El EM global sube de 0,127 a 0,223 solo por las abstenciones correctas, por lo que debe leerse junto al EM sobre preguntas con respuesta.
 - **Few-shot:** con ejemplos equilibrados (2 con respuesta y 2 con abstención) el modelo se abstiene aún más (cobertura 0,32) y detecta menos preguntas sin respuesta, con un 62 % más de tokens de entrada. Los ejemplos transmiten una proporción de abstención (50 %) muy superior a la real (15 %) y el modelo la imita.
