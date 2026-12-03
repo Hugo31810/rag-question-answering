@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ruff
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# PyCharm
+.idea/
+
+# Course data (not redistributable)
+data/raw/**
+!data/raw/
+!data/raw/.gitkeep
+data/processed/*.json
+
+# Embedding caches (regenerated automatically)
+data/interim/*.npy
+
+# Models
+models/external/**
+!models/external/
+!models/external/.gitkeep
+models/custom/**
+!models/custom/
+!models/custom/.gitkeep
+
+# Personal study material
+*.pdf
