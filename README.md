@@ -59,11 +59,11 @@ Alternativa sin uv: `pip install -r requirements.txt && pip install -e .`
 Copiar `questions.json` y `contexts.json` en `data/raw/` y ejecutar en orden:
 
 ```bash
-python scripts/processing/prepare_splits.py
-python scripts/experiments/llm_norag.py --prompt zeroshot              # sin recuperación (sin RAG)
-python scripts/experiments/retrieval_eval.py --retrievers bm25 dense   # solo recuperación
-python scripts/experiments/llm_rag.py --retriever bm25 --k 3           # RAG
-python scripts/experiments/llm_agent.py                                # agente (TODO)
+uv run python scripts/processing/prepare_splits.py
+uv run python scripts/experiments/llm_norag.py --prompt zeroshot --output text   # sin recuperación (sin RAG)
+uv run python scripts/experiments/retrieval_eval.py --retrievers bm25 dense      # solo recuperación
+uv run python scripts/experiments/llm_rag.py --retriever bm25 --k 3              # RAG
+uv run python scripts/experiments/llm_agent.py                                   # agente (TODO)
 ```
 
 Todos los scripts aceptan `--model`, `--split {dev,test}` y `--limit N` para iteraciones rápidas; los que generan respuestas aceptan además `--output {text,parser,structured}`. Los resultados se comparan en `notebooks/compare.ipynb`.
@@ -72,25 +72,26 @@ Todos los scripts aceptan `--model`, `--split {dev,test}` y `--limit N` para ite
 
 ### Datos
 
-<!-- TODO S1: completar con las cifras de eda.ipynb -->
-
-Cada pregunta se clasifica según qué campos son `null`:
+350 preguntas en inglés, clasificadas según qué campos son `null` (análisis completo en `notebooks/eda.ipynb`):
 
 | Tipo | `answer` | `context` | Comportamiento esperado | Nº |
 |---|---|---|---|---|
-| internal | ✓ | ✓ | responder con la colección interna | TODO |
-| external | ✓ | null | responder con fuentes externas (web) | TODO |
-| adversarial | null | ✓ | abstenerse | TODO |
-| unanswerable | null | null | abstenerse | TODO |
+| internal | ✓ | ✓ | responder con la colección interna | 250 (71,4 %) |
+| external | ✓ | null | responder con fuentes externas (web) | 50 (14,3 %) |
+| unanswerable | null | null | abstenerse | 50 (14,3 %) |
 
-Partición estratificada por tipo (semilla 42): **train 10 %** (ejemplos *few-shot* y calibración de umbrales), **dev 45 %** (comparación y selección) y **test 45 %** (solo para el enfoque final).
+- **Preguntas:** las *unanswerable* son en su mayoría frases sin contenido factual ("!!", "..."); las *external* tratan sobre hechos recientes que no están en la colección. Sin búsqueda externa, el techo teórico es del 85,7 %.
+- **Respuestas:** mediana de 2 palabras (75 % ≤ 3; 28 % con dígitos), lo que justifica *exact match* y F1 de tokens.
+- **Colección:** 20 233 párrafos de 477 artículos (117 palabras de media), usados directamente como chunks. Solo 250 (1,2 %) son de referencia y cada uno responde a una única pregunta.
+- **Partición** estratificada por tipo (semilla 42): **train** 35 (ejemplos *few-shot* y calibración de umbrales), **dev** 157 (conjunto de validación: comparación y selección de propuestas) y **test** 158 (evaluación final del enfoque elegido).
 
 ### Métricas
 
-- **Respuestas:** *exact match* y F1 de tokens tras normalización (evaluación oficial de SQuAD v2). Al ser respuestas cerradas de pocas palabras, las métricas clásicas son adecuadas; se desglosan por tipo de pregunta para ver en qué casos falla el sistema. <!-- TODO: LLM-as-a-judge sobre una muestra para cuantificar paráfrasis correctas penalizadas por exact match -->
+- **Respuestas:** *exact match* y F1 de tokens tras normalización (evaluación oficial de SQuAD v2). Al ser respuestas cerradas de pocas palabras, las métricas clásicas son adecuadas; se desglosan por tipo de pregunta para ver en qué casos falla el sistema. <!-- TODO: factual correctness con LLM-as-a-judge sobre una muestra para cuantificar paráfrasis correctas penalizadas por exact match -->
 - **Abstención:** precisión, *recall* y F1 tomando "abstenerse" como clase positiva, y cobertura (fracción de preguntas respondidas).
-- **Recuperación:** Recall@k y MRR de la selección de candidatos sobre las preguntas con párrafo de referencia (hay un único chunk relevante por pregunta).
-- **Coste:** latencia media, tokens de entrada (coste del *prefill*) y de salida (coste del *decode*) y nº de llamadas al LLM por pregunta.
+- **Recuperación:** Hit Rate@K y MRR sobre las preguntas con chunk de referencia (más NDCG@K). Al haber un único chunk relevante por pregunta, Recall@K equivale a Hit Rate@K y MAP a MRR, y Precision@K no aporta información adicional. Al disponer de chunks etiquetados, se prefieren estas métricas a *context precision/recall* de Ragas.
+- **Componentes:** EM cuando el chunk correcto está en el contexto (`em_given_hit`, calidad de la generación) y cuando no (`em_given_miss`, conocimiento interno), para localizar si falla la recuperación o la generación. Como aproximación de *faithfulness* para respuestas cortas, fracción de respuestas que aparecen en los chunks recuperados (`answer_in_context`). *Answer relevancy* no se usa porque no es informativa con respuestas de pocas palabras.
+- **Coste:** tiempo de recuperación y construcción del contexto, latencia de generación, tokens de entrada (coste del *prefill*) y de salida (coste del *decode*) y nº de llamadas al LLM por pregunta.
 
 ### Propuestas
 
@@ -105,9 +106,21 @@ Partición estratificada por tipo (semilla 42): **train 10 %** (ejemplos *few-sh
 
 ### Resultados
 
-<!-- TODO S4/S5: tabla de compare.ipynb (dev) y del mejor enfoque en test -->
+Resultados en **dev** (157 preguntas) con `qwen2.5:3b-instruct-q4_K_M` y `temperature=0` (resultados deterministas). <!-- TODO S4/S5: añadir RAG, agente y evaluación final en test -->
 
-| Propuesta | EM | F1 | F1 abst. | Hit Rate@1 | Latencia (s) | Tokens entrada |
-|---|---|---|---|---|---|---|
-| Sin RAG · zero-shot · texto (qwen2.5 3B) | 0,127 | 0,179 | 0,207 | — | 0,54 | 101 |
-TODO: breve análisis y justificación del enfoque elegido.
+| Propuesta | EM | F1 | EM con resp. | EM internal | EM external | EM unanswerable | F1 abst. | Cobertura | Latencia (s) | Tokens entrada |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Sin RAG · zero-shot · texto | 0,127 | 0,179 | 0,127 | 0,116 | 0,182 | 0,130 | 0,207 | 0,962 | 0,54 | 101 |
+| Sin RAG · zero-shot con abstención · texto | 0,223 | 0,266 | 0,090 | 0,089 | 0,091 | 1,000 | 0,383 | 0,382 | 0,53 | 150 |
+| Sin RAG · few-shot (4, equilibrado) con abstención · texto | 0,191 | 0,216 | 0,082 | 0,071 | 0,136 | 0,826 | 0,292 | 0,318 | 0,51 | 243 |
+| Sin RAG · chain-of-thought con abstención · texto | **0,255** | **0,309** | **0,134** | **0,116** | **0,227** | 0,957 | **0,444** | 0,516 | 4,15 | 187 |
+| Sin RAG · zero-shot con abstención · estructurada | 0,217 | 0,238 | 0,082 | 0,080 | 0,091 | 1,000 | 0,326 | 0,248 | 0,68 | 149 |
+
+**Sin recuperación.**
+- **Conocimiento interno insuficiente:** el modelo acierta como mucho el 11,6 % de las preguntas *internal*. Ningún prompt lo mejora: los datos concretos de Wikipedia no están en un modelo de 3B, lo que motiva la recuperación.
+- **Abstención (zero-shot):** sin instrucciones de abstención responde al 96 % de las preguntas e inventa respuestas incluso para entradas sin contenido. Al permitirle abstenerse detecta el 100 % de las preguntas sin respuesta, pero se vuelve excesivamente conservador (cobertura 0,38 frente a 0,85 ideal) y renuncia a 5 respuestas correctas. El EM global sube de 0,127 a 0,223 solo por las abstenciones correctas, por lo que debe leerse junto al EM sobre preguntas con respuesta.
+- **Few-shot:** con ejemplos equilibrados (2 con respuesta y 2 con abstención) el modelo se abstiene aún más (cobertura 0,32) y detecta menos preguntas sin respuesta, con un 62 % más de tokens de entrada. Los ejemplos transmiten una proporción de abstención (50 %) muy superior a la real (15 %) y el modelo la imita.
+- **Chain-of-thought:** es la mejor estrategia sin recuperación. Mantiene los aciertos del zero-shot y detecta 22 de 23 preguntas sin respuesta (F1 de abstención 0,44): razonar le permite evaluar su conocimiento antes de decidir si responde. A cambio, multiplica por 8 la latencia y por 11 los tokens generados.
+- **Salida estructurada:** con el mismo prompt, la decodificación restringida no mejora al texto libre. El modelo se abstiene más (cobertura 0,25) y es un 28 % más lenta; su ventaja es garantizar el formato, no la calidad.
+
+TODO: análisis del resto de propuestas y justificación del enfoque elegido.
