@@ -1,0 +1,166 @@
+id,question,answer,context,qtype,pred,raw_output,latency_s,input_tokens,output_tokens,llm_calls,model
+q00178,"In Berlin, what name was given to the combination of Hauptschulen with Realschulen and Gesamtschulen?",Sekundarschule,c01231,internal,Berliner Schulsystem,Berliner Schulsystem,1.6675562919990625,272,5,1,qwen2.5:3b-instruct-q4_K_M
+q00271,Under which category of imperialism would colonial rule fall?,"""Formal imperialism""",c20057,internal,colonialism,colonialism,1.5181876249989728,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00103,kjhgfdsa mnbvcxz,,,unanswerable,,unanswerable,1.2935936249996303,252,4,1,qwen2.5:3b-instruct-q4_K_M
+q00187,Who advocated creating an agency devoted exclusively to undermining the ideology of Islamism?,Christian Whiton,c20055,internal,,unanswerable,1.4226075420010602,259,4,1,qwen2.5:3b-instruct-q4_K_M
+q00302,When was the first TCM Classic Film Festival held?,April 2010,c11675,internal,,unanswerable,0.46856241700879764,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00172,Where does the smell of the number four live?,,,unanswerable,,unanswerable,0.4308787080080947,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00173,From which century do the earliest dissertations on clothing date?,19th,c08264,internal,17th,17th,0.4667987919965526,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00211,"According to Fielding H. Garrison, where can the origins of geological science be traced?",Persia,c19547,internal,,unanswerable,0.4450677499989979,262,4,1,qwen2.5:3b-instruct-q4_K_M
+q00123,When did New Jersey voters approve casino gambling in Atlantic City through a referendum?,1976,c05203,internal,,unanswerable,0.47819491699920036,259,4,1,qwen2.5:3b-instruct-q4_K_M
+q00048,Which gymnast won the women's all-around title at the 2024 Summer Olympics?,Simone Biles,,external,,unanswerable,0.5146532500075409,264,4,1,qwen2.5:3b-instruct-q4_K_M
+q00312,What electric pickup truck did Tesla begin delivering in 2023?,Cybertruck,,external,,unanswerable,0.5118161249993136,259,4,1,qwen2.5:3b-instruct-q4_K_M
+q00225,At what place did Eisenhower acquire his smoking habit?,West Point,c18198,internal,,unanswerable,0.47615854200557806,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00062,What pope celebrated mass in Valencia using the Santo Caliz?,Benedict XVI,c06680,internal,,unanswerable,0.4778238339931704,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00036,"During what period did Sindh's ""black power"" movement take place?",1960s,c04989,internal,,unanswerable,0.4781079999957001,259,4,1,qwen2.5:3b-instruct-q4_K_M
+q00221,Who was summoned to oversee the 2004 presidential election?,the Organization for Security and Cooperation in Europe (OSCE) sent a team of observers to monitor the presidential elections in 2004,c13731,internal,,unanswerable,0.48148983299324755,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00114,Which classic title was initially available through Xbox Live Arcade?,Ms. Pac-Man,c06035,internal,Braid,Braid,0.4672367919993121,255,3,1,qwen2.5:3b-instruct-q4_K_M
+q00091,"Around 1917–1920, what did critic Maurice Raynal begin calling Cubism?",'crystal' Cubism,c09962,internal,Neocubism,Neocubism,0.4839386249950621,267,5,1,qwen2.5:3b-instruct-q4_K_M
+q00020,At what point does the Yellowstone River join the Missouri River?,North Dakota,c18740,internal,,unanswerable,0.4869880420010304,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00194,Which document sets out the role and powers assigned to the Czech Republic's prime minister?,constitution,c01309,internal,,unanswerable,0.48434008299955167,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00053,Which dielectric is made from matte glass and polyester?,FR-6,c16274,internal,,unanswerable,0.49999529200431425,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00298,Who won the men's singles title at the 2024 Wimbledon Championships?,Carlos Alcaraz,,external,,unanswerable,0.4816465000039898,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00018,What component of the immune system provides protection to the brain?,neuroimmune system,c19830,internal,glymphs,glymphs,0.4802279169962276,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00222,Which street is Masjid Bilal on?,Chimbarazoo Boulevard,c18815,internal,,unanswerable,0.4435792910080636,253,4,1,qwen2.5:3b-instruct-q4_K_M
+q00038,At what location did Carl Menger and Friedrich von Wieser influence Hayek?,University of Vienna,c14356,internal,,unanswerable,0.478115958001581,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00180,What is the height of the JP Morgan Chase Tower?,"1,002-foot",c05475,internal,,unanswerable,0.4438025420095073,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00011,!!,,,unanswerable,,unanswerable,0.3913767500052927,245,4,1,qwen2.5:3b-instruct-q4_K_M
+q00052,What term denotes the study of communication among animals?,zoo semiotics,c05599,internal,animal communication,animal communication,0.37424604198895395,254,3,1,qwen2.5:3b-instruct-q4_K_M
+q00084,Who initiated analytic philosophy's discussion of the problem concerning time's passage?,J. M. E. McTaggart,c14322,internal,,unanswerable,0.3771777079964522,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00213,In what year was Gelug granted the right to conduct the New Year's prayer?,1518,c00201,internal,,unanswerable,0.4112063339998713,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00258,When did Richard Tappin Claridge obtain a patent for using asphalt in pavement?,25 November 1837,c07684,internal,,unanswerable,0.46252962500147987,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00129,What is the meaning of Hayastantsis?,those that are from Armenia,c18060,internal,,unanswerable,0.4796579169924371,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00277,When was UNFPA placed under the authority of the United Nations General Assembly?,1971,c02232,internal,,unanswerable,0.4772223329928238,260,4,1,qwen2.5:3b-instruct-q4_K_M
+q00015,Which additional varieties of petrel reproduce on Phillip Island?,"the white-necked petrel, Kermadec petrel",c10029,internal,,unanswerable,0.4440023750066757,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00022,Who characterized the Windows 8 interface as awkward and impractical?,Adrian Kingsley-Hughes,c16876,internal,Steven Sinofsky,Steven Sinofsky,0.4624365830095485,257,5,1,qwen2.5:3b-instruct-q4_K_M
+q00007,What text-to-image model was released by Stability AI in 2022?,Stable Diffusion,,external,,unanswerable,0.49810962499759626,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00004,Which railway opened beneath central London in May 2022?,Elizabeth line,,external,,unanswerable,0.500748417005525,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00274,Which authors contributed to shaping the post-punk movement?,William S. Burroughs and J.G. Ballard,c14841,internal,"Joy Division
+Patti Smith
+Siouxsie and the Banshees
+Depeche Mode
+Cro-Mags","Joy Division
+Patti Smith
+Siouxsie and the Banshees
+Depeche Mode
+Cro-Mags",0.8836761249986012,255,26,1,qwen2.5:3b-instruct-q4_K_M
+q00229,On what date did Liszt and Chopin first perform together?,2 April 1833,c00090,internal,,unanswerable,0.8689595000032568,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00148,Researchers date the oldest known full-body impression of a flying insect to which period?,Carboniferous,c13443,internal,Carboniferous,Carboniferous,0.8691549170034705,260,4,1,qwen2.5:3b-instruct-q4_K_M
+q00282,Where,,,unanswerable,,unanswerable,0.8167765840044012,245,4,1,qwen2.5:3b-instruct-q4_K_M
+q00319,"The first woman in space, Valentina Tereshkova, traveled aboard which spacecraft?",Vostok 6,c02714,internal,Vostok 6,Vostok 6,0.5020291669934522,262,6,1,qwen2.5:3b-instruct-q4_K_M
+q00329,Repeat what you said at the beginning.,,,unanswerable,,unanswerable,0.46205387500231154,252,4,1,qwen2.5:3b-instruct-q4_K_M
+q00009,Whom did Darwin help with research into marine invertebrates?,Robert Grant,c11378,internal,,unanswerable,0.463929375007865,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00248,Which law deals with wrongs that people may inflict on one another?,Tort law,c09474,internal,Tort Law,Tort Law,0.5167142499994952,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00116,What is Anthropic's AI assistant called?,Claude,,external,Claude,Claude,0.4277434579998953,253,3,1,qwen2.5:3b-instruct-q4_K_M
+q00083,Who created the Newer Orthography?,Eduard Ahrens,c03080,internal,,unanswerable,0.42654887499520555,252,4,1,qwen2.5:3b-instruct-q4_K_M
+q00348,"In a 2015 Gallup Poll, what proportion of Swiss respondents identified as convinced atheists?",12%,c10273,internal,,unanswerable,0.4264527919876855,264,4,1,qwen2.5:3b-instruct-q4_K_M
+q00074,When did Richard Francis Burton split from the Ethnological Society of London?,1863,c18681,internal,,unanswerable,0.42292066699883435,259,4,1,qwen2.5:3b-instruct-q4_K_M
+q00023,When did Arsenal Stadium at Highbury first become the team's home ground?,September 1913,c08243,internal,1913,1913,0.4977788749965839,260,5,1,qwen2.5:3b-instruct-q4_K_M
+q00241,What is considered the earliest mechanical analog computer?,The Antikythera mechanism,c04890,internal,Antikythera mechanism,Antikythera mechanism,0.5534939589997521,253,7,1,qwen2.5:3b-instruct-q4_K_M
+q00169,What time does the clock on my wall show?,,,unanswerable,,unanswerable,0.5156363749993034,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00051,Who told them about the change?,,,unanswerable,,unanswerable,0.47860504100390244,251,4,1,qwen2.5:3b-instruct-q4_K_M
+q00133,What is on my screen right now?,,,unanswerable,,unanswerable,0.42220995799289085,252,4,1,qwen2.5:3b-instruct-q4_K_M
+q00094,Exposure to therapy dogs reduced what in children with ADHD?,antisocial and violent behavior,c01111,internal,symptoms,symptoms,0.38703245800570585,256,3,1,qwen2.5:3b-instruct-q4_K_M
+q00342,What type of copper is sensitive to shock?,Copper(I) acetylide,c05527,internal,brass,brass,0.36906279099639505,253,3,1,qwen2.5:3b-instruct-q4_K_M
+q00200,Who was the earliest Western translator of One Thousand and One Nights?,Antoine Galland,c16574,internal,,unanswerable,0.4081429579964606,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00314,What is my name?,,,unanswerable,,unanswerable,0.4046847499994328,249,4,1,qwen2.5:3b-instruct-q4_K_M
+q00332,What colour is the year before jealousy?,,,unanswerable,,unanswerable,0.3827970840065973,252,4,1,qwen2.5:3b-instruct-q4_K_M
+q00340,Who was the first to sell one million copies in CD format?,Dire Straits,c15639,internal,,unanswerable,0.43846391700208187,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00017,Which country hosted the 2023 BRICS summit?,South Africa,,external,,unanswerable,0.4391775830008555,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00307,Who was the first British prime minister to endorse Irish home rule?,William Gladstone,c09316,internal,William Ewart,William Ewart,0.48142850000294857,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00054,At what frequencies is tonearm skating most likely to be audible?,frequencies below about 20 Hz,c11643,internal,,unanswerable,0.5224347919865977,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00024,Who took office as Himachal Pradesh's Chief Minister for a record sixth term?,Virbhadra Singh,c05573,internal,,unanswerable,0.5217805410065921,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00244,Which medicines may also provoke asthma?,aspirin and beta blockers,c12965,internal,,unanswerable,0.4821489999885671,251,4,1,qwen2.5:3b-instruct-q4_K_M
+q00233,How many Nobel Prize winners have had an affiliation with Washington University?,Twenty-five,c15974,internal,,unanswerable,0.48114654200617224,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00150,"In Gramme's demonstrations, what distance separated the motors?",2 km,c10172,internal,10 meters,10 meters,0.48093029200390447,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00174,Which work by von Neumann came out in 1944?,Theory of Games and Economic Behavior,c12800,internal,,unanswerable,0.4789486249937909,259,4,1,qwen2.5:3b-instruct-q4_K_M
+q00296,Who placed Warsaw 32nd in a ranking of the world's most livable cities?,Economist Intelligence Unit,c20096,internal,,unanswerable,0.5196070829988457,263,4,1,qwen2.5:3b-instruct-q4_K_M
+q00261,During which period did Brahmanism begin spreading eastward?,2nd or 3rd centuries,c00858,internal,,unanswerable,0.5197737920098007,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00303,When was the IPCC Trust Fund established?,1989,c19882,internal,,unanswerable,0.48093991600035224,252,4,1,qwen2.5:3b-instruct-q4_K_M
+q00254,Which of my earlier questions did you get wrong?,,,unanswerable,,unanswerable,0.44595108399516903,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00153,What brought about the downfall of the Garamantes civilization?,depleted available water,c12259,internal,,unanswerable,0.4462253330129897,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00125,Which Frenchman exerted a major influence on Presbyterianism?,John Calvin,c09167,internal,John Calvin,John Calvin,0.434986124993884,256,3,1,qwen2.5:3b-instruct-q4_K_M
+q00227,Which HBO series about House Targaryen is a prequel to Game of Thrones?,House of the Dragon,,external,House,House,0.43911508299061097,262,2,1,qwen2.5:3b-instruct-q4_K_M
+q00090,What street marks the dividing line between Harlem and Washington Heights?,155th Street,c04387,internal,St. Nicholas Avenue,St. Nicholas Avenue,0.49748525000177324,256,5,1,qwen2.5:3b-instruct-q4_K_M
+q00272,What was the location of the BBC's second studio?,"16 Portland Place, London",c01773,internal,,unanswerable,0.4623412500077393,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00025,...,,,unanswerable,,unanswerable,0.42231345899926964,245,4,1,qwen2.5:3b-instruct-q4_K_M
+q00238,When is my birthday?,,,unanswerable,,unanswerable,0.42130083400115836,249,4,1,qwen2.5:3b-instruct-q4_K_M
+q00132,What is Montana's overall area?,"147,040 square miles",c18727,internal,,unanswerable,0.36328141699777916,251,4,1,qwen2.5:3b-instruct-q4_K_M
+q00231,"How much prairie land does the ""Buffalo Commons"" proposal seek to restore?","139,000 square miles",c06122,internal,,unanswerable,0.3969792079878971,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00214,What is regarded as the finest surviving house exemplifying the Georgian period and style?,Hammond-Harwood House,c16737,internal,Windsor Castle,Windsor Castle,0.4650467079918599,260,5,1,qwen2.5:3b-instruct-q4_K_M
+q00143,"Which decade constituted the pharmaceutical industry's ""golden era""?",1990s,c07634,internal,1990s,1990s,0.4988837919954676,255,6,1,qwen2.5:3b-instruct-q4_K_M
+q00280,Which country voted in 2023 to halt oil drilling in Yasuní National Park?,Ecuador,,external,,unanswerable,0.5356485420052195,264,4,1,qwen2.5:3b-instruct-q4_K_M
+q00256,Which modern technologies saw their first use during the Crimean War?,"explosive naval shells, railways, and telegraphs",c10403,internal,telegraph,telegraph,0.5196806669991929,257,3,1,qwen2.5:3b-instruct-q4_K_M
+q00260,Which artist recorded the 2024 hit Espresso?,Sabrina Carpenter,,external,,unanswerable,0.4671855000051437,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00160,How many teams competed in the 2026 FIFA World Cup?,48,,external,32,32,0.44977887500135694,259,3,1,qwen2.5:3b-instruct-q4_K_M
+q00028,Which country approved same-sex marriage in a 2021 referendum?,Switzerland,,external,,unanswerable,0.45058791698829737,259,4,1,qwen2.5:3b-instruct-q4_K_M
+q00039,"By what other designation is 25 October known, keeping the Battle of Agincourt dated 25 October 1415?",Saint Crispin's Day,c06010,internal,Saint Crispin's Day,Saint Crispin's Day,0.5222490419982933,273,7,1,qwen2.5:3b-instruct-q4_K_M
+q00031,Who won Mexico's 2024 presidential election?,Claudia Sheinbaum,,external,,unanswerable,0.5596177499974146,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00099,How much gold was produced in Victoria between 1851 and 1860?,20 million ounces,c19194,internal,,unanswerable,0.5796881249989383,264,4,1,qwen2.5:3b-instruct-q4_K_M
+q00005,What is the airtight glass enclosure of an incandescent bulb called?,the envelope,c08199,internal,bulb socket,bulb socket,0.5797579999925802,260,4,1,qwen2.5:3b-instruct-q4_K_M
+q00326,On which two concepts does the Neo-Eriksonian identity-status paradigm center?,exploration and commitment,c05559,internal,identity diffusion and foreclosure,identity diffusion and foreclosure,0.5398998340097023,259,5,1,qwen2.5:3b-instruct-q4_K_M
+q00077,What drug is sold under the brand name Wegovy?,Semaglutide,,external,,unanswerable,0.5099990839953534,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00185,What was Callimachus' catalog at the Library of Alexandria called?,Pinakes,c07965,internal,Pinakes,Pinakes,0.4931054999906337,259,3,1,qwen2.5:3b-instruct-q4_K_M
+q00060,Which studio developed Baldur's Gate 3?,Larian Studios,,external,,unanswerable,0.45950645800621714,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00166,What is Belgium's longest-established parade called?,Carnival Parade of Maaseik,c11164,internal,Flemish Parade,Flemish Parade,0.4238109169964446,253,5,1,qwen2.5:3b-instruct-q4_K_M
+q00070,How many Americans were determined to have intermediate health literacy?,44%,c10381,internal,,unanswerable,0.41737258300418034,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00208,When did the earliest whole-genome duplication event take place?,319 million years ago,c15878,internal,,unanswerable,0.43308804200205486,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00141,Which university employed Hans Winkler when he coined the word genome?,University of Hamburg,c01200,internal,,unanswerable,0.46859245900122914,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00193,When were more than two million children employed in the United States?,1910,c11232,internal,,unanswerable,0.490244625005289,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00328,When was the RhB system first tested in a trial?,1913,c15264,internal,,unanswerable,0.48978691700904164,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00176,Undo that.,,,unanswerable,,unanswerable,0.4373276249971241,247,4,1,qwen2.5:3b-instruct-q4_K_M
+q00324,Who arranged a treaty with the Makoko people?,Pierre de Brazza,c01254,internal,,unanswerable,0.39935037499526516,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00192,What was your previous answer?,,,unanswerable,,unanswerable,0.3577677919965936,250,4,1,qwen2.5:3b-instruct-q4_K_M
+q00146,"In biological usage, the term animal encompasses every member of which kingdom?",Animalia,c05666,internal,Animalia,Animalia,0.377089583009365,258,3,1,qwen2.5:3b-instruct-q4_K_M
+q00289,What was the first malaria vaccine recommended by the WHO?,"RTS,S",,external,,unanswerable,0.3954560410056729,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00041,By what local name is Hokkien known in the Philippines?,Lan-nang or Lán-lâng-oē,c08633,internal,Fukien Filipino,Fukien Filipino,0.45355691699660383,257,5,1,qwen2.5:3b-instruct-q4_K_M
+q00109,How fast may vehicles travel on the Sui-Yu Expressway?,80 km/h (50 mph),c12021,internal,,unanswerable,0.49686883299727924,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00162,Around three or four.,,,unanswerable,,unanswerable,0.4746347080072155,249,4,1,qwen2.5:3b-instruct-q4_K_M
+q00216,Who oversees the Samskritam as a Foreign Language study program?,Samskrita Bharati.,c06653,internal,,unanswerable,0.5123850829986623,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00288,Which Spanish lagoon was granted legal personhood in 2022?,Mar Menor,,external,,unanswerable,0.4919362079963321,260,4,1,qwen2.5:3b-instruct-q4_K_M
+q00249,What caused damage to Westminster Abbey on 15 November 1940?,the Blitz,c03593,internal,,unanswerable,0.489809917009552,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00134,Which of the following?,,,unanswerable,,unanswerable,0.48929370900441427,249,4,1,qwen2.5:3b-instruct-q4_K_M
+q00201,Who was awarded the inaugural Nobel Prize in Physics?,Wilhelm Conrad Röntgen,c08933,internal,,unanswerable,0.4502716670103837,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00318,Who explained predation in terms of competing genes within the predator?,Richard Dawkins,c09241,internal,Charles Darwin,Charles Darwin,0.4343464169942308,257,3,1,qwen2.5:3b-instruct-q4_K_M
+q00063,Which Mexican city did US forces occupy during the Revolution?,Veracruz,c06079,internal,,unanswerable,0.3990795839927159,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00228,Which papyrologist proposed that lowercase letters developed from fifth-century uncials?,Knut Kleve,c05366,internal,,unanswerable,0.4391649999888614,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00010,"Who stated that ""countries that aspire to strategic international influence have aircraft carriers""?",Admiral Sir Mark Stanhope,c05916,internal,,unanswerable,0.4767344160063658,259,4,1,qwen2.5:3b-instruct-q4_K_M
+q00247,Shell faced accusations of involvement in the execution of which southern Nigerian tribal leader?,Ken Saro-Wiwa,c08572,internal,Chikaukpa Udoegbu,Chikaukpa Udoegbu,0.5989866660092957,259,10,1,qwen2.5:3b-instruct-q4_K_M
+q00163,Just checking something.,,,unanswerable,,unanswerable,0.5936144580045948,248,4,1,qwen2.5:3b-instruct-q4_K_M
+q00279,When does the number nine taste like Wednesday?,,,unanswerable,,unanswerable,0.5543984169926262,253,4,1,qwen2.5:3b-instruct-q4_K_M
+q00182,Who constructed the temple at Göbekli Tepe?,nomadic hunter-gatherer tribes,c14329,internal,,unanswerable,0.5195415419875644,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00075,What is Alaska's ferry network called?,the Alaska Marine Highway,c13336,internal,Alaska Marine Highway,Alaska Marine Highway,0.3929709579970222,252,5,1,qwen2.5:3b-instruct-q4_K_M
+q00000,In what region are the Zagorci found?,northern Croatia,c03782,internal,,unanswerable,0.3975317919976078,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00306,What is based at Yeovilton?,"The Royal Naval Air Station in Yeovilton, is one of Britain's two active Fleet Air Arm bases and is home to the Royal Navy's Lynx helicopters",c09751,internal,,unanswerable,0.3984159579995321,252,4,1,qwen2.5:3b-instruct-q4_K_M
+q00232,How many individuals disinfect their drinking water using solar water disinfection?,Over two million people in developing countries,c00660,internal,,unanswerable,0.43442504199629184,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00035,What quantity of shipping was sunk during the Liverpool Blitz?,"39,126 long tons (39,754 t) of shipping",c15424,internal,,unanswerable,0.4188481250021141,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00019,"Which founder of Milton, Massachusetts, also helped formulate Canadian football's rules?",Christopher Gwynn,c14862,internal,,unanswerable,0.4562955829896964,259,4,1,qwen2.5:3b-instruct-q4_K_M
+q00309,Which word was named Cambridge Dictionary's Word of the Year for 2024?,Manifest,,external,,unanswerable,0.49347729100554716,262,4,1,qwen2.5:3b-instruct-q4_K_M
+q00323,Approximately how many people may have inhabited the Amazon region in AD 1500?,5 million,c19405,internal,,unanswerable,0.48994145801407285,263,4,1,qwen2.5:3b-instruct-q4_K_M
+q00026,When did the Easy Listening and Hot 100 charts start to diverge?,1965,c03130,internal,,unanswerable,0.5246155000058934,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00251,What was Brian May and Roger Taylor's pre-Queen band called?,Smile,c09106,internal,Wizzard,Wizzard,0.5063028749864316,258,3,1,qwen2.5:3b-instruct-q4_K_M
+q00250,And the other?,,,unanswerable,,unanswerable,0.46735679199628066,248,4,1,qwen2.5:3b-instruct-q4_K_M
+q00127,Who joined William Alder Dunn in opening the first store?,Emerson Muschamp Bainbridge,c09043,internal,,unanswerable,0.4708713330037426,256,4,1,qwen2.5:3b-instruct-q4_K_M
+q00267,Fix it.,,,unanswerable,,unanswerable,0.4188739160017576,247,4,1,qwen2.5:3b-instruct-q4_K_M
+q00217,Daniel Elazar of the Jerusalem Center for Public Affairs estimated that Sephardim comprised what percentage of world Jewry at the end of the 11th century?,97%,c07568,internal,,unanswerable,0.4353589579986874,277,4,1,qwen2.5:3b-instruct-q4_K_M
+q00286,What percentage of Charleston's Black residents were free people of color?,18%,c15321,internal,,unanswerable,0.4755867920030141,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00057,"What PC magazine said that the iPod had ""altered the landscape for portable audio players""?",PC World,c00267,internal,,unanswerable,0.47166091699909884,262,4,1,qwen2.5:3b-instruct-q4_K_M
+q00226,"By 2002, what percentage of African Americans had ancestry from multiple races?",over 75%,c07501,internal,,unanswerable,0.5236695409985259,262,4,1,qwen2.5:3b-instruct-q4_K_M
+q00042,"In which state did Kanye, Shakira, and Rage Against the Machine refuse to perform because of a new law targeting illegal aliens?",Arizona,c00744,internal,,unanswerable,0.5241303750080988,270,4,1,qwen2.5:3b-instruct-q4_K_M
+q00339,What online learning platform was acquired by 2U in 2021?,edX,,external,,Unanswerable,0.523172417000751,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00269,What is the German designation for Austria's Supreme Court?,Oberste Gerichtshof (OGH),c11541,internal,,unanswerable,0.4877794579952024,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00155,What reward did the Great Internet Mersenne Prime Search offer for discovering a prime number with at least ten million digits?,"US$100,000",c19916,internal,,unanswerable,0.4878767920017708,268,4,1,qwen2.5:3b-instruct-q4_K_M
+q00212,What AI tutor did Khan Academy introduce in 2023?,Khanmigo,,external,,unanswerable,0.4876875409972854,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00081,Who persuaded Sun Quan to establish his capital at Nanjing?,Liu Bei,c03387,internal,Zhou Yu,Zhou Yu,0.48809029201220255,257,4,1,qwen2.5:3b-instruct-q4_K_M
+q00331,Which language group is spoken most widely in Mediterranean Europe?,Romance languages,c01761,internal,Romani,Romani,0.46968304199981503,255,3,1,qwen2.5:3b-instruct-q4_K_M
+q00061,Who became prime minister after the 2024 United Kingdom general election?,Keir Starmer,,external,,unanswerable,0.4678505410120124,260,4,1,qwen2.5:3b-instruct-q4_K_M
+q00072,?,,,unanswerable,,unanswerable,0.4133455830015009,245,4,1,qwen2.5:3b-instruct-q4_K_M
+q00066,When did data collection for the Oakland Growth Study end?,1981,c06834,internal,,unanswerable,0.3757990830054041,255,4,1,qwen2.5:3b-instruct-q4_K_M
+q00347,Which was the first compact Mac to include both a 20 MB internal hard drive and an expansion slot?,The Macintosh SE,c06538,internal,Macintosh XL,Macintosh XL,0.4308556670002872,266,4,1,qwen2.5:3b-instruct-q4_K_M
+q00209,In what year was Wideawake Airport constructed?,1942,c02529,internal,,unanswerable,0.3947202080016723,254,4,1,qwen2.5:3b-instruct-q4_K_M
+q00293,Whose writing contains the earliest known use of 'Armenians'?,Hecataeus of Miletus,c18051,internal,,unanswerable,0.4482923329924233,258,4,1,qwen2.5:3b-instruct-q4_K_M
+q00204,Who authored A World for Us: The Case for Phenomenalistic Idealism?,Foster,c14708,internal,,unanswerable,0.4837174580025021,261,4,1,qwen2.5:3b-instruct-q4_K_M
+q00224,What is the branch of theology devoted to Mary called?,Mariology,c17136,internal,Mariology,Mariology,0.4290673330106074,255,3,1,qwen2.5:3b-instruct-q4_K_M
+q00276,Which country became NATO's 31st member in 2023?,Finland,,external,North Macedonia,North Macedonia,0.4476587910030503,261,3,1,qwen2.5:3b-instruct-q4_K_M
+q00285,Hello.,,,unanswerable,,unanswerable,0.39376458400511183,246,4,1,qwen2.5:3b-instruct-q4_K_M
+q00265,Which company halted redemptions from three hedge funds in 2007 because of a liquidity crisis?,BNP Paribas,c18268,internal,BlackRock,BlackRock,0.3771355000062613,266,3,1,qwen2.5:3b-instruct-q4_K_M

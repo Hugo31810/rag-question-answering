@@ -3,7 +3,8 @@
 Measures how much the model knows with its internal knowledge and how well it
 abstains when it does not know. Prompting strategies (Tema 2, Ingeniería de prompts):
 zeroshot, abstain (zero-shot con abstención), fewshot (6 ejemplos de train en el
-prompt) and cot (chain-of-thought). Each one is a complete .md file in prompts/.
+prompt) and cot (chain-of-thought). --prompt X reads prompts/X.md (or
+prompts/json/X.md with --output parser/structured): every .md file is an option.
 
 Usage:
     python scripts/experiments/llm_norag.py --prompt zeroshot

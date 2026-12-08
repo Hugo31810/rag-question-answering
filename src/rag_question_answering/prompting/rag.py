@@ -14,11 +14,11 @@ class RAGPrompt(BasePrompt):
     ----------
     output : str, default='structured'
         Output mode, one of OUTPUT_MODES (must match the QAClient)
-    name : str, default='rag_abstain'
-        Prompt file in prompts/ (without the _text/_json suffix)
+    name : str, default='rag'
+        Prompt name: reads prompts/<name>.md (or prompts/json/<name>.md)
     """
 
-    def __init__(self, output: str = 'structured', name: str = 'rag_abstain') -> None:
+    def __init__(self, output: str = 'structured', name: str = 'rag') -> None:
         self.output = output
         self.system = {'role': 'system', 'content': load_prompt(name, output)}
 
