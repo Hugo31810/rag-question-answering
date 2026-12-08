@@ -1,6 +1,6 @@
 """RAG prompt: construcción del contexto con las fuentes recuperadas (Tema 4)."""
 
-from rag_question_answering.prompting.base import BasePrompt
+from rag_question_answering.prompting.base import BasePrompt, load_prompt
 
 
 class RAGPrompt(BasePrompt):
@@ -14,13 +14,13 @@ class RAGPrompt(BasePrompt):
     ----------
     output : str, default='structured'
         Output mode, one of OUTPUT_MODES (must match the QAClient)
-    template : str, default='rag_abstain.md'
-        System prompt template under prompts/
+    name : str, default='rag_abstain'
+        Prompt file in prompts/ (without the _text/_json suffix)
     """
 
-    def __init__(self, output: str = 'structured', template: str = 'rag_abstain.md') -> None:
+    def __init__(self, output: str = 'structured', name: str = 'rag_abstain') -> None:
         self.output = output
-        self.system = self.system_message(template, output, abstain=True, cot=False)
+        self.system = {'role': 'system', 'content': load_prompt(name, output)}
 
     @staticmethod
     def format_context(passages: list[dict]) -> str:
@@ -43,7 +43,7 @@ class RAGPrompt(BasePrompt):
         )
 
     def build(self, question: str, passages: list[dict] | None = None, **kwargs) -> list[dict]:
-        """Build the system message and a user message with context and question."""
+        """System message and a user message with the context and the question."""
         context = self.format_context(passages or []) or '(no sources available)'
         user = f'# Context\n{context}\n\n# Question\n{question}'
         return [self.system, {'role': 'user', 'content': user}]

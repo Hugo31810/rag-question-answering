@@ -9,3 +9,7 @@ Think step by step before answering: reason briefly (at most three sentences) ab
 - The final answer must be concise, without explanations.
 - Only answer if you are confident that the answer is correct.
 - If you do not know the answer or the question cannot be answered reliably, abstain instead of guessing.
+
+# Output format
+- Respond only with the JSON {"reasoning": "...", "answer": "..."}.
+- If you abstain, set "answer" to null.

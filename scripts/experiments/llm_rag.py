@@ -43,7 +43,9 @@ def main():
     df = dataset.split(args.split, args.limit).copy()
     retriever = get_retriever(args.retriever, dataset.contexts)
     prompt = RAGPrompt(output=args.output)
-    client = QAClient(args.model, output=args.output, max_concurrency=args.concurrency)
+    client = QAClient(
+        args.model, output=args.output, cot=prompt.cot, max_concurrency=args.concurrency
+    )
 
     # Retrieval + context construction (timed: part of the cost of the system)
     start = perf_counter()

@@ -30,7 +30,7 @@ La estructura sigue el proyecto de ejemplo de la asignatura ([llm-project-exampl
 │   ├── eda.ipynb             # análisis exploratorio
 │   ├── compare.ipynb         # tabla comparativa en dev
 │   └── best.ipynb            # evaluación final en test
-├── prompts/                  # plantillas de prompts: rol, tarea y restricciones
+├── prompts/                  # prompts completos (rol, tarea, restricciones y formato): <nombre>_text.md / <nombre>_json.md
 ├── results/                  # predicciones por experimento: results/<experimento>/<split>.csv
 ├── scripts/
 │   ├── processing/           # prepare_splits.py
@@ -97,7 +97,7 @@ Todos los scripts aceptan `--model`, `--split {dev,test}` y `--limit N` para ite
 
 | Propuesta | Descripción | Código |
 |---|---|---|
-| Sin RAG | Modelo de lenguaje sin recuperación: prompts zero-shot, zero-shot con abstención, few-shot y chain-of-thought | `llm_norag.py` |
+| Sin RAG | Modelo de lenguaje sin recuperación: prompts zero-shot, zero-shot con abstención, few-shot (6 ejemplos de train con la proporción real de abstención) y chain-of-thought. Cada prompt es un `.md` completo en `prompts/` | `llm_norag.py` |
 | Salidas | Texto libre vs. *output parser* (JSON validado con Pydantic) vs. salida estructurada (decodificación restringida) | `--output` |
 | Modelos | TODO: 2-3 modelos de Ollama de distinto tamaño / cuantización | `--model` |
 | Selección de candidatos | Recuperación léxica (BM25), densa (bi-encoder), búsqueda híbrida en paralelo (RRF) y en cascada (*reranking* con cross-encoder) | `retrieval_eval.py` |
@@ -112,14 +112,14 @@ Resultados en **dev** (157 preguntas) con `qwen2.5:3b-instruct-q4_K_M` y `temper
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sin RAG · zero-shot · texto | 0,127 | 0,179 | 0,127 | 0,116 | 0,182 | 0,130 | 0,207 | 0,962 | 0,54 | 101 |
 | Sin RAG · zero-shot con abstención · texto | 0,223 | 0,266 | 0,090 | 0,089 | 0,091 | 1,000 | 0,383 | 0,382 | 0,53 | 150 |
-| Sin RAG · few-shot (4, equilibrado) con abstención · texto | 0,191 | 0,216 | 0,082 | 0,071 | 0,136 | 0,826 | 0,292 | 0,318 | 0,51 | 243 |
+| Sin RAG · few-shot equilibrado (4 aleatorios de train: 2 + 2, como turnos) · texto | 0,191 | 0,216 | 0,082 | 0,071 | 0,136 | 0,826 | 0,292 | 0,318 | 0,51 | 243 |
 | Sin RAG · chain-of-thought con abstención · texto | **0,255** | **0,309** | **0,134** | **0,116** | **0,227** | 0,957 | **0,444** | 0,516 | 4,15 | 187 |
 | Sin RAG · zero-shot con abstención · estructurada | 0,217 | 0,238 | 0,082 | 0,080 | 0,091 | 1,000 | 0,326 | 0,248 | 0,68 | 149 |
 
 **Sin recuperación.** 
 - **Conocimiento interno insuficiente:** el modelo acierta como mucho el 11,6 % de las preguntas *internal*. Ningún prompt lo mejora: los datos concretos de Wikipedia no están en un modelo de 3B, lo que motiva la recuperación.
 - **Abstención (zero-shot):** sin instrucciones de abstención responde al 96 % de las preguntas e inventa respuestas incluso para entradas sin contenido. Al permitirle abstenerse detecta el 100 % de las preguntas sin respuesta, pero se vuelve excesivamente conservador (cobertura 0,38 frente a 0,85 ideal) y renuncia a 5 respuestas correctas. El EM global sube de 0,127 a 0,223 solo por las abstenciones correctas, por lo que debe leerse junto al EM sobre preguntas con respuesta.
-- **Few-shot:** con ejemplos equilibrados (2 con respuesta y 2 con abstención) el modelo se abstiene aún más (cobertura 0,32) y detecta menos preguntas sin respuesta, con un 62 % más de tokens de entrada. Los ejemplos transmiten una proporción de abstención (50 %) muy superior a la real (15 %) y el modelo la imita.
+- **Few-shot:** con ejemplos equilibrados (2 con respuesta y 2 con abstención) el modelo se abstiene aún más (cobertura 0,32) y detecta menos preguntas sin respuesta, con un 62 % más de tokens de entrada. Los ejemplos transmiten una proporción de abstención (50 %) muy superior a la real (15 %) y el modelo la imita. Por ello se sustituyen por 6 ejemplos de train elegidos a mano con la proporción real (4 *internal*, 1 *external*, 1 *unanswerable*) e incluidos en el propio prompt (`prompts/norag_fewshot_*.md`). TODO: resultado.
 - **Chain-of-thought:** es la mejor estrategia sin recuperación. Mantiene los aciertos del zero-shot y detecta 22 de 23 preguntas sin respuesta (F1 de abstención 0,44): razonar le permite evaluar su conocimiento antes de decidir si responde. A cambio, multiplica por 8 la latencia y por 11 los tokens generados.
 - **Salida estructurada:** con el mismo prompt, la decodificación restringida no mejora al texto libre. El modelo se abstiene más (cobertura 0,25) y es un 28 % más lenta; su ventaja es garantizar el formato, no la calidad.
 

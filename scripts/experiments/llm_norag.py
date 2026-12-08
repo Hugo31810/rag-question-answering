@@ -2,7 +2,8 @@
 
 Measures how much the model knows with its internal knowledge and how well it
 abstains when it does not know. Prompting strategies (Tema 2, Ingeniería de prompts):
-zeroshot, abstain (zero-shot con abstención), fewshot and cot (chain-of-thought).
+zeroshot, abstain (zero-shot con abstención), fewshot (6 ejemplos de train en el
+prompt) and cot (chain-of-thought). Each one is a complete .md file in prompts/.
 
 Usage:
     python scripts/experiments/llm_norag.py --prompt zeroshot
@@ -16,7 +17,7 @@ approach based on dev set performance.
 import argparse
 
 from rag_question_answering import evaluation
-from rag_question_answering.config import DEFAULT_LLM, SEED
+from rag_question_answering.config import DEFAULT_LLM
 from rag_question_answering.dataset import QADataset
 from rag_question_answering.llm.inference import QAClient
 from rag_question_answering.prompting.base import OUTPUT_MODES
@@ -30,7 +31,6 @@ def parse_args():
     parser.add_argument('--model', default=DEFAULT_LLM)
     parser.add_argument('--split', choices=['dev', 'test'], default='dev')
     parser.add_argument('--limit', type=int, default=None, help='only the first N questions')
-    parser.add_argument('--n-shots', type=int, default=4)
     parser.add_argument('--concurrency', type=int, default=4)
     return parser.parse_args()
 
@@ -41,17 +41,9 @@ def main():
     dataset = QADataset()
     df = dataset.split(args.split, args.limit).copy()
 
-    examples = None
-    if args.prompt == 'fewshot':
-        # Balanced demonstrations from train: with answer and with abstention
-        examples = (
-            dataset.train.groupby(dataset.train['answer'].isna(), group_keys=False)
-            .apply(lambda g: g.sample(args.n_shots // 2, random_state=SEED))
-            .sample(frac=1, random_state=SEED)
-        )
-    prompt = NoRAGPrompt(args.prompt, output=args.output, examples=examples)
+    prompt = NoRAGPrompt(args.prompt, output=args.output)
     client = QAClient(
-        args.model, output=args.output, cot=args.prompt == 'cot', max_concurrency=args.concurrency
+        args.model, output=args.output, cot=prompt.cot, max_concurrency=args.concurrency
     )
 
     print('=' * 70 + f'\nPROCESSING {args.split.upper()} SET ({len(df)} questions)\n' + '=' * 70)

@@ -29,18 +29,24 @@ def clean_answer(answer: str | None) -> str | None:
     """Strip quotes and punctuation; empty strings and abstention markers become None."""
     if answer is None:
         return None
-    cleaned = answer.strip().strip('."\'`').strip()
+    cleaned = re.sub(r'^\s*answer\s*:\s*', '', answer, flags=re.IGNORECASE)  # few-shot prefix
+    cleaned = cleaned.strip().strip('."\'`').strip()
     if not cleaned or cleaned.lower() in {ABSTAIN_TEXT, 'null', 'none', 'unknown'}:
         return None
     return cleaned
 
 
 def parse_text(text: str, cot: bool) -> str | None:
-    """Output parser for free text: the answer, or the `Answer:` line with chain-of-thought."""
-    if cot:
-        matches = re.findall(r'answer\s*:\s*(.+)', text, flags=re.IGNORECASE)
-        return clean_answer(matches[-1]) if matches else None
-    return clean_answer(text)
+    """
+    Output parser for free text.
+
+    If the output contains `Answer:` lines (chain-of-thought, or a model imitating
+    the few-shot examples), the last one is the answer; otherwise the whole text.
+    """
+    matches = re.findall(r'answer\s*:\s*(.+)', text, flags=re.IGNORECASE)
+    if matches:
+        return clean_answer(matches[-1])
+    return None if cot else clean_answer(text)
 
 
 def parse_json(text: str, schema: type[BaseModel]) -> BaseModel:
@@ -63,7 +69,8 @@ class QAClient:
         Pydantic (output parser); invalid outputs are retried `max_retries` times.
         'structured': structured output with the schema (constrained decoding).
     cot : bool, default=False
-        Expect a reasoning before the answer (chain-of-thought prompts)
+        Expect a reasoning before the answer: pass `prompt.cot` so that the
+        parser always matches the prompt
     temperature : float, default=0.0
         Sampling temperature (0 = greedy decoding)
     num_predict : int, optional

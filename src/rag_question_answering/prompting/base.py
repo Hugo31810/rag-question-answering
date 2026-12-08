@@ -1,6 +1,13 @@
-"""Shared chat-prompt base class and output-format instructions."""
+"""Shared chat-prompt base class.
 
-import json
+Each prompt lives in prompts/ as a complete Markdown file (role, task, constraints
+and output format), exactly as the model receives it. The output format must match
+the parser used by QAClient, so there is one file per output family:
+
+    <name>_text.md -> free text ('unanswerable' = abstention)
+    <name>_json.md -> JSON {"answer": ...} for output='parser' or 'structured'
+"""
+
 from abc import ABC, abstractmethod
 
 from rag_question_answering.config import PROMPTS_DIR
@@ -14,80 +21,42 @@ OUTPUT_MODES = ['text', 'parser', 'structured']
 ABSTAIN_TEXT = 'unanswerable'
 
 
-def format_instructions(output: str, abstain: bool, cot: bool) -> str:
+def load_prompt(name: str, output: str) -> str:
     """
-    Build the `# Output format` block appended to every system prompt.
+    Read the complete system prompt `prompts/<name>_<text|json>.md`.
 
     Parameters
     ----------
+    name : str
+        Prompt name, e.g. 'norag_cot'
     output : str
-        One of OUTPUT_MODES
-    abstain : bool
-        Whether the prompt allows the model to abstain
-    cot : bool
-        Whether the model must reason before the answer (chain-of-thought)
+        One of OUTPUT_MODES: 'text' reads the _text file, 'parser' and
+        'structured' read the _json file
 
     Returns
     -------
     str
-        Output format instructions consistent with the parser used by QAClient
+        Prompt text with surrounding whitespace stripped
     """
-    if output == 'text':
-        if cot:
-            lines = [
-                'Write your brief reasoning, then a last line with the format `Answer: <answer>`.'
-            ]
-            if abstain:
-                lines.append(f'If you abstain, the last line must be `Answer: {ABSTAIN_TEXT}`.')
-        else:
-            lines = ['Respond only with the answer, without any additional text.']
-            if abstain:
-                lines.append(f'If you abstain, respond only with `{ABSTAIN_TEXT}`.')
-    else:
-        schema = '{"reasoning": "...", "answer": "..."}' if cot else '{"answer": "..."}'
-        lines = [f'Respond only with the JSON {schema}.']
-        if abstain:
-            lines.append('If you abstain, set "answer" to null.')
-    return '# Output format\n' + '\n'.join(f'- {line}' for line in lines)
-
-
-def format_answer(answer, output: str) -> str:
-    """Write a reference answer in the output format (used for few-shot turns)."""
-    if output == 'text':
-        return answer if answer is not None else ABSTAIN_TEXT
-    return json.dumps({'answer': answer})
+    suffix = 'text' if output == 'text' else 'json'
+    return (PROMPTS_DIR / f'{name}_{suffix}.md').read_text(encoding='utf-8').strip()
 
 
 class BasePrompt(ABC):
     """
     Base chat-prompt builder.
 
-    The system message follows the prompt components seen in class (role, task,
-    constraints and output format) separated with Markdown delimiters. Subclasses
-    implement ``build`` to return the full chat message list.
+    Attributes
+    ----------
+    system : dict
+        System message with the complete prompt read from prompts/
+    cot : bool
+        Whether the prompt asks for a reasoning before the answer (chain-of-thought),
+        so that QAClient knows how to parse the output
     """
 
-    @staticmethod
-    def load(name: str) -> str:
-        """
-        Read and strip a template file from the prompts directory.
-
-        Parameters
-        ----------
-        name : str
-            Template file name under the prompts directory
-
-        Returns
-        -------
-        str
-            File contents with surrounding whitespace stripped
-        """
-        return (PROMPTS_DIR / name).read_text(encoding='utf-8').strip()
-
-    def system_message(self, template: str, output: str, abstain: bool, cot: bool) -> dict:
-        """System message: template (role, task, constraints) + output format."""
-        content = f'{self.load(template)}\n\n{format_instructions(output, abstain, cot)}'
-        return {'role': 'system', 'content': content}
+    system: dict
+    cot: bool = False
 
     @abstractmethod
     def build(self, question: str, **kwargs) -> list[dict]:
