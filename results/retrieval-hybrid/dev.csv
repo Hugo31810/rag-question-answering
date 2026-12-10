@@ -1,0 +1,158 @@
+id,question,context,qtype,retrieved_ids,top1_score
+q00178,"In Berlin, what name was given to the combination of Hauptschulen with Realschulen and Gesamtschulen?",c01231,internal,c01231|c13842|c13858|c07598|c12415|c16303|c01229|c16604|c01232|c12404,0.03278688524590164
+q00271,Under which category of imperialism would colonial rule fall?,c20057,internal,c20057|c20058|c20061|c20056|c20065|c20059|c20074|c15720|c20092|c20068,0.03225806451612903
+q00103,kjhgfdsa mnbvcxz,,unanswerable,c20233|c07460|c06747|c18984|c06740|c14482|c06741|c08031|c06742|c02183,0.01639344262295082
+q00187,Who advocated creating an agency devoted exclusively to undermining the ideology of Islamism?,c20055,internal,c20055|c20021|c20020|c20048|c20017|c20022|c20019|c20042|c20036|c20024,0.03278688524590164
+q00302,When was the first TCM Classic Film Festival held?,c11675,internal,c11675|c11690|c11688|c11674|c11669|c11682|c11689|c11676|c11678|c11684,0.03278688524590164
+q00172,Where does the smell of the number four live?,,unanswerable,c13478|c10560|c05847|c18658|c19296|c09122|c02393|c09120|c19295|c17344,0.02649445272396092
+q00173,From which century do the earliest dissertations on clothing date?,c08264,internal,c08264|c08268|c08267|c08270|c08276|c08259|c09606|c08263|c08278|c17541,0.03252247488101534
+q00211,"According to Fielding H. Garrison, where can the origins of geological science be traced?",c19547,internal,c19547|c10809|c10852|c19534|c19549|c19548|c05323|c05841|c09052|c10853,0.032266458495966696
+q00123,When did New Jersey voters approve casino gambling in Atlantic City through a referendum?,c05203,internal,c05208|c05203|c05227|c05223|c05226|c05205|c05207|c05204|c05197|c05229,0.03252247488101534
+q00048,Which gymnast won the women's all-around title at the 2024 Summer Olympics?,,external,c10643|c08542|c08545|c16195|c01134|c18069|c06235|c08694|c07071|c01139,0.030798389007344232
+q00312,What electric pickup truck did Tesla begin delivering in 2023?,,external,c10175|c05900|c10173|c19356|c07870|c13932|c04056|c11656|c06750|c11654,0.032266458495966696
+q00225,At what place did Eisenhower acquire his smoking habit?,c18198,internal,c18198|c18199|c18163|c18131|c18203|c18129|c18125|c18204|c18200|c18202,0.03278688524590164
+q00062,What pope celebrated mass in Valencia using the Santo Caliz?,c06680,internal,c06680|c10115|c17659|c12668|c10137|c06691|c12678|c10122|c10154|c06690,0.03278688524590164
+q00036,"During what period did Sindh's ""black power"" movement take place?",c04989,internal,c04989|c12524|c12526|c12525|c12552|c07652|c20047|c11348|c15270|c20049,0.03278688524590164
+q00221,Who was summoned to oversee the 2004 presidential election?,c13731,internal,c13731|c13730|c13723|c13717|c13716|c13712|c13720|c13709|c13729|c13734,0.03252247488101534
+q00114,Which classic title was initially available through Xbox Live Arcade?,c06035,internal,c06035|c06028|c06025|c06032|c06037|c06029|c06046|c06030|c06040|c06038,0.03278688524590164
+q00091,"Around 1917–1920, what did critic Maurice Raynal begin calling Cubism?",c09962,internal,c09962|c09964|c09946|c09963|c09938|c09939|c09937|c09944|c09945|c09957,0.03278688524590164
+q00020,At what point does the Yellowstone River join the Missouri River?,c18740,internal,c18740|c18739|c18741|c18729|c14129|c14796|c09211|c19937|c18738|c18966,0.03278688524590164
+q00194,Which document sets out the role and powers assigned to the Czech Republic's prime minister?,c01309,internal,c01309|c01303|c01304|c01288|c14728|c01290|c01322|c13263|c01306|c08496,0.03278688524590164
+q00053,Which dielectric is made from matte glass and polyester?,c16274,internal,c16274|c16275|c10775|c16273|c13864|c13869|c13866|c10797|c13875|c13868,0.03278688524590164
+q00298,Who won the men's singles title at the 2024 Wimbledon Championships?,,external,c03347|c15107|c02991|c08545|c08697|c19677|c04749|c14837|c01816|c03349,0.031544957774465976
+q00018,What component of the immune system provides protection to the brain?,c19830,internal,c19830|c19833|c19860|c19858|c19866|c05234|c19834|c19845|c04412|c19843,0.03278688524590164
+q00222,Which street is Masjid Bilal on?,c18815,internal,c18815|c15926|c04372|c04369|c15923|c12199|c04383|c04386|c14497|c12537,0.03278688524590164
+q00038,At what location did Carl Menger and Friedrich von Wieser influence Hayek?,c14356,internal,c14356|c14393|c14357|c14352|c14355|c14351|c14349|c14373|c14354|c14353,0.032266458495966696
+q00180,What is the height of the JP Morgan Chase Tower?,c05475,internal,c10714|c19696|c05475|c13593|c12103|c14515|c06393|c08028|c00464|c19755,0.031754032258064516
+q00011,!!,,unanswerable,c06729|c20233|c12372|c06747|c11685|c06740|c11179|c06741|c01842|c06742,0.020673486786018755
+q00052,What term denotes the study of communication among animals?,c05599,internal,c05599|c05822|c05596|c05604|c05602|c05601|c05594|c05597|c18710|c19070,0.03278688524590164
+q00084,Who initiated analytic philosophy's discussion of the problem concerning time's passage?,c14322,internal,c14322|c14303|c14304|c14302|c12681|c14321|c12690|c12789|c14318|c09992,0.03252247488101534
+q00213,In what year was Gelug granted the right to conduct the New Year's prayer?,c00201,internal,c00201|c12325|c00183|c00178|c06009|c17872|c06018|c05769|c02515|c12303,0.03278688524590164
+q00258,When did Richard Tappin Claridge obtain a patent for using asphalt in pavement?,c07684,internal,c07684|c07695|c07686|c07703|c07685|c07708|c07675|c07704|c07693|c19274,0.03278688524590164
+q00129,What is the meaning of Hayastantsis?,c18060,internal,c18060|c13662|c12973|c18551|c12967|c15610|c12980|c04463|c18859|c12679,0.03131881575727918
+q00277,When was UNFPA placed under the authority of the United Nations General Assembly?,c02232,internal,c02232|c02247|c02230|c02231|c02239|c02236|c02242|c02237|c02250|c02243,0.03278688524590164
+q00015,Which additional varieties of petrel reproduce on Phillip Island?,c10029,internal,c10029|c03313|c10605|c10025|c17350|c09387|c05168|c10022|c17377|c18575,0.03278688524590164
+q00022,Who characterized the Windows 8 interface as awkward and impractical?,c16876,internal,c16876|c16875|c16862|c16861|c16837|c16838|c16842|c16863|c16859|c16848,0.03278688524590164
+q00007,What text-to-image model was released by Stability AI in 2022?,,external,c17707|c12037|c04865|c12036|c02500|c16928|c00380|c16929|c00289|c12044,0.01639344262295082
+q00004,Which railway opened beneath central London in May 2022?,,external,c15266|c12185|c03879|c12141|c03399|c12186|c01940|c15949|c12188|c06416,0.032018442622950824
+q00274,Which authors contributed to shaping the post-punk movement?,c14841,internal,c14841|c14842|c14840|c14846|c14843|c14838|c14839|c14856|c14849|c14853,0.032018442622950824
+q00229,On what date did Liszt and Chopin first perform together?,c00090,internal,c00091|c00090|c00089|c00147|c00087|c00146|c00143|c00086|c00101|c00123,0.032266458495966696
+q00148,Researchers date the oldest known full-body impression of a flying insect to which period?,c13443,internal,c13443|c13444|c13483|c13442|c13485|c13105|c13481|c13439|c13469|c13488,0.03278688524590164
+q00282,Where,,unanswerable,c06118|c00465|c15602|c15973|c17498|c07183|c04350|c01409|c04082|c03005,0.01639344262295082
+q00319,"The first woman in space, Valentina Tereshkova, traveled aboard which spacecraft?",c02714,internal,c02714|c02720|c02713|c02751|c02752|c02707|c02733|c02704|c02722|c02730,0.03278688524590164
+q00329,Repeat what you said at the beginning.,,unanswerable,c04922|c00624|c05596|c14590|c15713|c14676|c04959|c19340|c15181|c14942,0.02427116752685172
+q00009,Whom did Darwin help with research into marine invertebrates?,c11378,internal,c11378|c11382|c11384|c11417|c11387|c11408|c11404|c11418|c11385|c11371,0.03278688524590164
+q00248,Which law deals with wrongs that people may inflict on one another?,c09474,internal,c09474|c12272|c03914|c09471|c15427|c03929|c11048|c09494|c11014|c19602,0.03278688524590164
+q00116,What is Anthropic's AI assistant called?,,external,c00289|c02342|c04959|c04564|c06337|c18710|c02294|c01974|c14170|c15138,0.031754032258064516
+q00083,Who created the Newer Orthography?,c03080,internal,c03080|c14732|c05897|c04596|c05879|c14516|c05895|c03146|c05359|c05360,0.03278688524590164
+q00348,"In a 2015 Gallup Poll, what proportion of Swiss respondents identified as convinced atheists?",c10273,internal,c10273|c10266|c13152|c03535|c09571|c14599|c10274|c03553|c10250|c10275,0.03278688524590164
+q00074,When did Richard Francis Burton split from the Ethnological Society of London?,c18681,internal,c18681|c13508|c07735|c07331|c05775|c18676|c12161|c11377|c15157|c11419,0.03278688524590164
+q00023,When did Arsenal Stadium at Highbury first become the team's home ground?,c08243,internal,c08245|c08244|c08243|c08225|c08239|c08232|c08226|c08253|c08240|c08246,0.032266458495966696
+q00241,What is considered the earliest mechanical analog computer?,c04890,internal,c04899|c04885|c04900|c04905|c04890|c04897|c04904|c04901|c04907|c04896,0.03252247488101534
+q00169,What time does the clock on my wall show?,,unanswerable,c03190|c12683|c03234|c03184|c12696|c03219|c03183|c12850|c12686|c07048,0.03252247488101534
+q00051,Who told them about the change?,,unanswerable,c20156|c18047|c07111|c05038|c07556|c02456|c09703|c03227|c10742|c07615,0.01639344262295082
+q00133,What is on my screen right now?,,unanswerable,c16863|c12856|c16862|c16856|c17554|c05984|c16840|c16884|c00637|c16850,0.03252247488101534
+q00094,Exposure to therapy dogs reduced what in children with ADHD?,c01111,internal,c01111|c01108|c01100|c01110|c01075|c01079|c01076|c01121|c01109|c01092,0.03278688524590164
+q00342,What type of copper is sensitive to shock?,c05527,internal,c05543|c05531|c05532|c05536|c05527|c05535|c05519|c05528|c05546|c16260,0.029709507042253523
+q00200,Who was the earliest Western translator of One Thousand and One Nights?,c16574,internal,c16574|c16939|c16916|c18404|c16934|c14825|c16932|c16935|c10495|c16926,0.03278688524590164
+q00314,What is my name?,,unanswerable,c13790|c07565|c10945|c18082|c01825|c05567|c07733|c05555|c00007|c12034,0.025827404887101765
+q00332,What colour is the year before jealousy?,,unanswerable,c09426|c13998|c16327|c17563|c12200|c17567|c08834|c17542|c15222|c17541,0.01639344262295082
+q00340,Who was the first to sell one million copies in CD format?,c15639,internal,c15639|c15634|c15652|c11616|c15653|c15640|c15641|c15645|c11665|c15635,0.03278688524590164
+q00017,Which country hosted the 2023 BRICS summit?,,external,c04043|c09533|c00032|c05122|c17080|c15023|c18188|c04056|c10243|c04218,0.03278688524590164
+q00307,Who was the first British prime minister to endorse Irish home rule?,c09316,internal,c09316|c09322|c07104|c11724|c01321|c01312|c01315|c01323|c01310|c01298,0.03278688524590164
+q00054,At what frequencies is tonearm skating most likely to be audible?,c11643,internal,c11643|c11661|c05453|c05454|c11644|c09648|c05289|c05283|c05455|c05253,0.03278688524590164
+q00024,Who took office as Himachal Pradesh's Chief Minister for a record sixth term?,c05573,internal,c05573|c05584|c05588|c05572|c05586|c05579|c05571|c05590|c05578|c05575,0.03278688524590164
+q00244,Which medicines may also provoke asthma?,c12965,internal,c12969|c12966|c12984|c12965|c12979|c12968|c12981|c12977|c12989|c12985,0.03128054740957967
+q00233,How many Nobel Prize winners have had an affiliation with Washington University?,c15974,internal,c15974|c10254|c19778|c15999|c02077|c12387|c19781|c19652|c16002|c19782,0.032018442622950824
+q00150,"In Gramme's demonstrations, what distance separated the motors?",c10172,internal,c10172|c10173|c10175|c10171|c10196|c10208|c10168|c10176|c10189|c10174,0.03278688524590164
+q00174,Which work by von Neumann came out in 1944?,c12800,internal,c12775|c12812|c12822|c12789|c12800|c12769|c12804|c12790|c12787|c12773,0.031024531024531024
+q00296,Who placed Warsaw 32nd in a ranking of the world's most livable cities?,c20096,internal,c20096|c20120|c20097|c20111|c20124|c20106|c20099|c20125|c20098|c20123,0.032266458495966696
+q00261,During which period did Brahmanism begin spreading eastward?,c00858,internal,c00858|c00857|c01749|c01754|c00886|c00888|c10088|c12483|c12495|c15518,0.0315136476426799
+q00303,When was the IPCC Trust Fund established?,c19882,internal,c19882|c19879|c19880|c19891|c19881|c19899|c19890|c19896|c19898|c02232,0.03278688524590164
+q00254,Which of my earlier questions did you get wrong?,,unanswerable,c07136|c19594|c07125|c13785|c04879|c01675|c07498|c18047|c04883|c01874,0.0288981288981289
+q00153,What brought about the downfall of the Garamantes civilization?,c12259,internal,c12259|c08461|c16290|c12482|c17513|c15719|c16287|c14613|c07939|c12515,0.03278688524590164
+q00125,Which Frenchman exerted a major influence on Presbyterianism?,c09167,internal,c09167|c09173|c09184|c09188|c09165|c09190|c09168|c17938|c09200|c09170,0.03131881575727918
+q00227,Which HBO series about House Targaryen is a prequel to Game of Thrones?,,external,c10882|c10885|c14095|c15125|c01788|c08297|c01789|c09521|c12390|c18820,0.02473040977713875
+q00090,What street marks the dividing line between Harlem and Washington Heights?,c04387,internal,c04387|c04376|c04390|c04389|c04392|c04373|c04384|c04383|c04388|c04374,0.032266458495966696
+q00272,What was the location of the BBC's second studio?,c01773,internal,c01773|c01772|c01783|c01777|c01791|c01794|c01774|c01787|c01780|c01769,0.03252247488101534
+q00025,...,,unanswerable,c20233|c02420|c06747|c14971|c06740|c05074|c06741|c02444|c06742|c05058,0.01639344262295082
+q00238,When is my birthday?,,unanswerable,c00071|c11839|c12200|c05110|c01805|c06010|c07475|c06011|c17551|c06014,0.02821869488536155
+q00132,What is Montana's overall area?,c18727,internal,c18727|c18725|c18724|c18747|c18720|c18749|c18738|c18754|c18739|c18745,0.032018442622950824
+q00231,"How much prairie land does the ""Buffalo Commons"" proposal seek to restore?",c06122,internal,c06122|c12435|c18760|c06125|c06129|c15465|c18761|c03186|c19079|c12091,0.03278688524590164
+q00214,What is regarded as the finest surviving house exemplifying the Georgian period and style?,c16737,internal,c16720|c16737|c16721|c16722|c16739|c16738|c16735|c16733|c16736|c16740,0.032018442622950824
+q00143,"Which decade constituted the pharmaceutical industry's ""golden era""?",c07634,internal,c07634|c07626|c07623|c07599|c07637|c07615|c07633|c07606|c07614|c07602,0.03278688524590164
+q00280,Which country voted in 2023 to halt oil drilling in Yasuní National Park?,,external,c08567|c08568|c08570|c19352|c08574|c08569|c16463|c16646|c15087|c17626,0.032266458495966696
+q00256,Which modern technologies saw their first use during the Crimean War?,c10403,internal,c10403|c10459|c10446|c10455|c10457|c10435|c10437|c10408|c10441|c10458,0.03278688524590164
+q00260,Which artist recorded the 2024 hit Espresso?,,external,c14481|c09405|c00966|c05346|c05355|c09434|c11604|c09260|c11668|c19699,0.023268398268398268
+q00160,How many teams competed in the 2026 FIFA World Cup?,,external,c05461|c16717|c08812|c11025|c17968|c16341|c10280|c07885|c14867|c13565,0.031754032258064516
+q00028,Which country approved same-sex marriage in a 2021 referendum?,,external,c10628|c07456|c08769|c15777|c08742|c00030|c00497|c10258|c15796|c01267,0.032266458495966696
+q00039,"By what other designation is 25 October known, keeping the Battle of Agincourt dated 25 October 1415?",c06010,internal,c06010|c03810|c19239|c06485|c08404|c10293|c12883|c10401|c13569|c02253,0.03278688524590164
+q00031,Who won Mexico's 2024 presidential election?,,external,c08766|c13709|c13344|c13728|c08767|c01264|c08742|c08768|c13720|c05414,0.030886196246139225
+q00099,How much gold was produced in Victoria between 1851 and 1860?,c19194,internal,c19194|c06436|c06387|c19184|c19179|c06396|c19196|c19185|c06386|c11275,0.03278688524590164
+q00005,What is the airtight glass enclosure of an incandescent bulb called?,c08199,internal,c08199|c08203|c08182|c08211|c08200|c08213|c08185|c08217|c08183|c08208,0.03278688524590164
+q00326,On which two concepts does the Neo-Eriksonian identity-status paradigm center?,c05559,internal,c05559|c05557|c05567|c05565|c05555|c06848|c05551|c05561|c05554|c06850,0.03278688524590164
+q00077,What drug is sold under the brand name Wegovy?,,external,c07602|c07633|c07598|c10976|c07618|c07251|c07595|c07628|c07630|c07635,0.030117753623188408
+q00185,What was Callimachus' catalog at the Library of Alexandria called?,c07965,internal,c07965|c07952|c07953|c07918|c07400|c07922|c07970|c07389|c07388|c07382,0.03278688524590164
+q00060,Which studio developed Baldur's Gate 3?,,external,c03017|c03056|c15113|c17639|c05116|c15672|c15138|c00769|c15139|c16039,0.027108970929195647
+q00166,What is Belgium's longest-established parade called?,c11164,internal,c11164|c11163|c05794|c11172|c05477|c11200|c11183|c11192|c11182|c05117,0.03278688524590164
+q00070,How many Americans were determined to have intermediate health literacy?,c10381,internal,c10381|c10382|c10380|c10383|c10379|c16590|c11303|c11407|c17945|c10385,0.03278688524590164
+q00208,When did the earliest whole-genome duplication event take place?,c15878,internal,c15878|c01222|c04284|c04282|c04285|c01204|c01220|c04279|c01212|c01217,0.03278688524590164
+q00141,Which university employed Hans Winkler when he coined the word genome?,c01200,internal,c01200|c04244|c01204|c15997|c04246|c01202|c14352|c01207|c01206|c01199,0.03252247488101534
+q00193,When were more than two million children employed in the United States?,c11232,internal,c11232|c11236|c11233|c11228|c11264|c11250|c11235|c11226|c19622|c11252,0.03278688524590164
+q00328,When was the RhB system first tested in a trial?,c15264,internal,c15264|c16073|c04585|c04590|c08429|c07496|c06609|c02694|c19765|c10061,0.032266458495966696
+q00176,Undo that.,,unanswerable,c07497|c12074|c01420|c00597|c03923|c03931|c13730|c03930|c12862|c03920,0.02803379416282642
+q00324,Who arranged a treaty with the Makoko people?,c01254,internal,c03944|c03947|c03946|c18750|c03894|c12308|c03942|c13744|c03928|c01254,0.029551337359792925
+q00192,What was your previous answer?,,unanswerable,c09709|c14676|c17827|c13148|c04565|c05336|c02456|c08147|c13210|c14971,0.02127659574468085
+q00146,"In biological usage, the term animal encompasses every member of which kingdom?",c05666,internal,c05666|c05599|c05676|c06179|c05670|c09389|c15913|c13134|c04489|c05673,0.03278688524590164
+q00289,What was the first malaria vaccine recommended by the WHO?,,external,c07601|c10975|c07604|c14413|c10854|c10960|c17181|c10974|c09717|c07609,0.03225806451612903
+q00041,By what local name is Hokkien known in the Philippines?,c08633,internal,c08633|c08632|c08645|c08643|c08631|c08648|c08637|c08647|c08644|c08967,0.03278688524590164
+q00109,How fast may vehicles travel on the Sui-Yu Expressway?,c12021,internal,c12021|c15950|c14551|c04236|c15341|c06430|c09554|c04527|c03400|c10572,0.03278688524590164
+q00162,Around three or four.,,unanswerable,c11598|c03824|c00939|c15370|c01072|c02231|c02712|c07793|c15583|c15410,0.026860955056179775
+q00216,Who oversees the Samskritam as a Foreign Language study program?,c06653,internal,c06653|c08988|c08986|c08130|c16186|c08987|c17212|c19645|c10267|c11761,0.03278688524590164
+q00288,Which Spanish lagoon was granted legal personhood in 2022?,,external,c17112|c17110|c15286|c02879|c15784|c17501|c15800|c15295|c15776|c15780,0.028283227848101264
+q00249,What caused damage to Westminster Abbey on 15 November 1940?,c03593,internal,c03593|c03590|c03603|c03576|c03588|c03591|c03616|c03604|c03594|c03619,0.032018442622950824
+q00134,Which of the following?,,unanswerable,c19386|c19299|c12303|c02654|c19055|c04663|c12406|c02670|c18059|c19334,0.01639344262295082
+q00201,Who was awarded the inaugural Nobel Prize in Physics?,c08933,internal,c10254|c19780|c02077|c08933|c13897|c14941|c08511|c16321|c13896|c12774,0.032266458495966696
+q00318,Who explained predation in terms of competing genes within the predator?,c09241,internal,c09241|c09244|c09233|c05668|c09253|c09234|c09256|c09248|c09242|c09247,0.03278688524590164
+q00063,Which Mexican city did US forces occupy during the Revolution?,c06079,internal,c06079|c08747|c08746|c08750|c08749|c05398|c05399|c05392|c05372|c05375,0.03252247488101534
+q00228,Which papyrologist proposed that lowercase letters developed from fifth-century uncials?,c05366,internal,c05366|c05362|c05357|c05363|c06201|c05360|c19067|c05879|c17202|c06199,0.03278688524590164
+q00010,"Who stated that ""countries that aspire to strategic international influence have aircraft carriers""?",c05916,internal,c05916|c05904|c05915|c05898|c05918|c05926|c05899|c05919|c05906|c05931,0.03278688524590164
+q00247,Shell faced accusations of involvement in the execution of which southern Nigerian tribal leader?,c08572,internal,c08572|c08573|c08557|c08562|c10694|c10674|c10657|c10677|c08564|c10656,0.03278688524590164
+q00163,Just checking something.,,unanswerable,c03215|c06207|c06200|c11077|c13827|c18822|c14323|c12040|c13830|c02075,0.01639344262295082
+q00279,When does the number nine taste like Wednesday?,,unanswerable,c11162|c11172|c05716|c11507|c02609|c06011|c05863|c12684|c00417|c06006,0.02871794871794872
+q00182,Who constructed the temple at Göbekli Tepe?,c14329,internal,c14329|c18946|c17752|c13643|c08784|c18919|c14634|c17801|c06951|c18947,0.03252247488101534
+q00075,What is Alaska's ferry network called?,c13336,internal,c13336|c13333|c13342|c13334|c13347|c13306|c13305|c00548|c13337|c13304,0.03278688524590164
+q00000,In what region are the Zagorci found?,c03782,internal,c03782|c01748|c01582|c16605|c12488|c04478|c17499|c03780|c13452|c08491,0.03278688524590164
+q00306,What is based at Yeovilton?,c09751,internal,c09751|c09764|c09756|c03846|c07781|c09750|c02435|c14690|c13820|c01932,0.03278688524590164
+q00232,How many individuals disinfect their drinking water using solar water disinfection?,c00660,internal,c00660|c00652|c00651|c00661|c00680|c10364|c02666|c14555|c00673|c00649,0.03278688524590164
+q00035,What quantity of shipping was sunk during the Liverpool Blitz?,c15424,internal,c15424|c15351|c15432|c15400|c15416|c15395|c15401|c16487|c15361|c15352,0.03278688524590164
+q00019,"Which founder of Milton, Massachusetts, also helped formulate Canadian football's rules?",c14862,internal,c14862|c14863|c14864|c14861|c16695|c14865|c14866|c14860|c14874|c16697,0.03278688524590164
+q00309,Which word was named Cambridge Dictionary's Word of the Year for 2024?,,external,c05825|c01054|c15572|c04887|c05711|c01053|c18536|c03751|c12057|c07692,0.028693528693528692
+q00323,Approximately how many people may have inhabited the Amazon region in AD 1500?,c19405,internal,c19405|c19408|c19409|c19406|c19403|c19407|c19400|c19413|c19420|c19417,0.03278688524590164
+q00026,When did the Easy Listening and Hot 100 charts start to diverge?,c03130,internal,c03134|c03130|c03128|c03139|c03132|c03138|c03152|c03151|c03147|c03141,0.03252247488101534
+q00251,What was Brian May and Roger Taylor's pre-Queen band called?,c09106,internal,c09141|c09162|c09152|c09106|c09139|c09142|c09159|c09113|c09145|c09108,0.03225806451612903
+q00250,And the other?,,unanswerable,c12356|c17567|c04810|c14869|c02899|c11511|c05551|c11560|c16043|c04948,0.01639344262295082
+q00127,Who joined William Alder Dunn in opening the first store?,c09043,internal,c09043|c09019|c09026|c09036|c09017|c09021|c09032|c09031|c09025|c09042,0.032266458495966696
+q00267,Fix it.,,unanswerable,c07351|c13817|c16929|c00334|c04929|c04578|c08278|c07204|c04959|c01455,0.02758751902587519
+q00217,Daniel Elazar of the Jerusalem Center for Public Affairs estimated that Sephardim comprised what percentage of world Jewry at the end of the 11th century?,c07568,internal,c07568|c07544|c07556|c09587|c07557|c09582|c07554|c09585|c07589|c07593,0.03278688524590164
+q00286,What percentage of Charleston's Black residents were free people of color?,c15321,internal,c15321|c15349|c15311|c15322|c15325|c05022|c07510|c07500|c05724|c11317,0.03278688524590164
+q00057,"What PC magazine said that the iPod had ""altered the landscape for portable audio players""?",c00267,internal,c00221|c00267|c00226|c00261|c00266|c00232|c00239|c06561|c00243|c00258,0.03252247488101534
+q00226,"By 2002, what percentage of African Americans had ancestry from multiple races?",c07501,internal,c05010|c07501|c07522|c07507|c13542|c13537|c07540|c07500|c05019|c07502,0.03131881575727918
+q00042,"In which state did Kanye, Shakira, and Rage Against the Machine refuse to perform because of a new law targeting illegal aliens?",c00744,internal,c00744|c19589|c12882|c00754|c15373|c00760|c07207|c00748|c19376|c00711,0.03278688524590164
+q00339,What online learning platform was acquired by 2U in 2021?,,external,c17833|c14770|c02575|c18941|c10933|c14773|c16837|c14771|c15767|c19500,0.03252247488101534
+q00269,What is the German designation for Austria's Supreme Court?,c11541,internal,c11541|c11544|c11530|c11543|c11540|c11529|c19395|c11537|c11548|c11547,0.03278688524590164
+q00155,What reward did the Great Internet Mersenne Prime Search offer for discovering a prime number with at least ten million digits?,c19916,internal,c19916|c19904|c19911|c19910|c19915|c19905|c19908|c19917|c19923|c19913,0.03278688524590164
+q00212,What AI tutor did Khan Academy introduce in 2023?,,external,c17833|c00289|c14274|c07999|c00157|c14157|c06244|c14155|c19786|c14769,0.03278688524590164
+q00081,Who persuaded Sun Quan to establish his capital at Nanjing?,c03387,internal,c03387|c03363|c03377|c03373|c03361|c03359|c03362|c15735|c03384|c03375,0.03278688524590164
+q00331,Which language group is spoken most widely in Mediterranean Europe?,c01761,internal,c01762|c01761|c01765|c01763|c01748|c08515|c12263|c15092|c06964|c02903,0.032266458495966696
+q00061,Who became prime minister after the 2024 United Kingdom general election?,,external,c09698|c09690|c01312|c07093|c01311|c01310|c01293|c01291|c09696|c07714,0.03252247488101534
+q00072,?,,unanswerable,c20233|c09709|c06747|c05074|c06740|c01426|c06741|c05060|c06742|c05077,0.01639344262295082
+q00066,When did data collection for the Oakland Growth Study end?,c06834,internal,c06834|c15300|c12093|c19734|c01738|c02195|c03899|c10382|c00557|c16069,0.03278688524590164
+q00347,Which was the first compact Mac to include both a 20 MB internal hard drive and an expansion slot?,c06538,internal,c06538|c06529|c06540|c06528|c06533|c06566|c06569|c06557|c06544|c00226,0.03278688524590164
+q00209,In what year was Wideawake Airport constructed?,c02529,internal,c02529|c16949|c16952|c16950|c08796|c05103|c10316|c17110|c01939|c19470,0.03278688524590164
+q00293,Whose writing contains the earliest known use of 'Armenians'?,c18051,internal,c18051|c18062|c18060|c18056|c18064|c18066|c18053|c16152|c18050|c16155,0.031544957774465976
+q00204,Who authored A World for Us: The Case for Phenomenalistic Idealism?,c14708,internal,c14708|c14707|c14723|c14701|c14704|c14719|c14705|c14702|c16807|c14697,0.03278688524590164
+q00224,What is the branch of theology devoted to Mary called?,c17136,internal,c06367|c06376|c06373|c06371|c06383|c06370|c06355|c06379|c06369|c06349,0.03252247488101534
+q00276,Which country became NATO's 31st member in 2023?,,external,c16174|c08487|c16176|c13182|c13267|c02004|c08458|c13272|c02001|c01481,0.03252247488101534
+q00285,Hello.,,unanswerable,c03142|c05596|c06739|c00814|c06740|c05840|c06741|c05600|c06742|c02316,0.01639344262295082
+q00265,Which company halted redemptions from three hedge funds in 2007 because of a liquidity crisis?,c18268,internal,c18268|c18325|c18282|c18328|c18273|c18307|c18326|c18297|c18340|c18310,0.03278688524590164

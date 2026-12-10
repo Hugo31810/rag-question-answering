@@ -1,13 +1,17 @@
 """Retrievers over the internal collection. Heavy dependencies are imported lazily."""
 
-RETRIEVERS = ['bm25', 'dense', 'hybrid', 'rerank']
+RETRIEVERS = ['bm25', 'dense', 'hybrid', 'rerank-bm25', 'rerank-hybrid']
 
 
 def get_retriever(name: str, contexts):
     """
     Build a retriever by name.
 
-    TODO S3: configure hybrid (bm25 + dense) and rerank (first stage + cross-encoder).
+    bm25          -> recuperación léxica
+    dense         -> recuperación densa (bi-encoder)
+    hybrid        -> búsqueda híbrida en paralelo: BM25 + densa fusionadas con RRF
+    rerank-bm25   -> búsqueda en cascada: BM25 + cross-encoder
+    rerank-hybrid -> búsqueda en cascada: híbrida + cross-encoder
     """
     if name == 'bm25':
         from rag_question_answering.retrieval.bm25 import BM25Retriever
@@ -18,14 +22,15 @@ def get_retriever(name: str, contexts):
 
         return DenseRetriever(contexts)
     if name == 'hybrid':
-        from rag_question_answering.retrieval.bm25 import BM25Retriever
-        from rag_question_answering.retrieval.dense import DenseRetriever
         from rag_question_answering.retrieval.hybrid import HybridRetriever
 
-        return HybridRetriever(contexts, [BM25Retriever(contexts), DenseRetriever(contexts)])
-    if name == 'rerank':
-        from rag_question_answering.retrieval.bm25 import BM25Retriever
+        return HybridRetriever(
+            contexts, [get_retriever('bm25', contexts), get_retriever('dense', contexts)]
+        )
+    if name.startswith('rerank-'):
         from rag_question_answering.retrieval.rerank import RerankRetriever
 
-        return RerankRetriever(contexts, first_stage=BM25Retriever(contexts))
+        return RerankRetriever(
+            contexts, first_stage=get_retriever(name.removeprefix('rerank-'), contexts)
+        )
     raise ValueError(f'Unknown retriever {name}. Choose from {RETRIEVERS}')

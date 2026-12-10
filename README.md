@@ -107,7 +107,7 @@ Todos los scripts aceptan `--model`, `--split {dev,test}` y `--limit N` para ite
 
 ### Resultados
 
-Resultados en **dev** (157 preguntas) con `temperature=0` (resultados deterministas). Salvo que se indique otro, el modelo es `qwen2.5:3b-instruct-q4_K_M`. <!-- TODO S4/S5: añadir RAG, agente y evaluación final en test -->
+Resultados en **dev** (157 preguntas) con `temperature=0` (resultados deterministas). Salvo que se indique otro, el modelo es `qwen2.5:3b-instruct-q4_K_M`. <!-- TODO S4/S5: añadir agente, LLM-as-a-judge y evaluación final en test -->
 
 | Propuesta | EM | F1 | EM con resp. | EM internal | EM external | EM unanswerable | F1 abst. | Cobertura | Latencia (s) | Tokens entrada |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -128,4 +128,40 @@ Resultados en **dev** (157 preguntas) con `temperature=0` (resultados determinis
 - **Salida estructurada:** con el mismo prompt, la decodificación restringida no mejora al texto libre. El modelo se abstiene más (cobertura 0,25) y es un 28 % más lenta; su ventaja es garantizar el formato, no la calidad.
 - **Modelos:** con el mismo prompt (zero-shot con abstención), se varía un solo factor cada vez respecto a qwen2.5 3B: la familia (llama3.2 3B, mismo tamaño) y el tamaño (qwen2.5 7B, misma familia). A igual tamaño y latencia, llama3.2 está mucho mejor calibrado: se abstiene menos sin motivo (cobertura 0,65) y logra el mejor F1 de abstención (0,54), a costa de 2 preguntas sin respuesta no detectadas. El modelo de 7B obtiene el mejor EM global (0,280) y con respuesta (21 aciertos frente a 12) con el doble de latencia, y supera a qwen2.5 3B con chain-of-thought siendo casi 4 veces más rápido: para este problema, un modelo mayor rinde más que hacer razonar a uno pequeño. Aun así, ningún modelo supera el 12,5 % en las preguntas *internal*: la recuperación es imprescindible.
 
-TODO: análisis del resto de propuestas y justificación del enfoque elegido.
+**Recuperación** (112 preguntas *internal* de dev, con un único chunk de referencia; sin LLM, `retrieval_eval.py`):
+
+| Recuperador | Hit@1 | Hit@3 | Hit@5 | Hit@10 | MRR | ms/consulta |
+|---|---|---|---|---|---|---|
+| BM25 (léxica) | 0,804 | 0,884 | 0,938 | 0,991 | 0,863 | 17 |
+| Densa (bi-encoder `all-mpnet-base-v2`) | 0,741 | 0,920 | 0,946 | 0,955 | 0,823 | 3 |
+| Híbrida en paralelo (BM25 + densa, RRF) | 0,848 | 0,929 | 0,982 | 0,991 | 0,898 | 22 |
+| **Cascada: BM25 → *reranking* con cross-encoder** | **0,946** | **0,982** | **0,991** | **0,991** | **0,966** | 62 |
+| Cascada: híbrida → *reranking* con cross-encoder | 0,946 | 0,982 | 0,982 | 0,991 | 0,965 | 63 |
+
+- **Léxica frente a densa:** BM25 sitúa mejor el chunk correcto en primera posición (Hit@1 0,80 frente a 0,74), porque las preguntas reutilizan nombres propios, fechas y términos literales del párrafo. La densa recupera más en el top 3 (0,92), pero falla cuando la respuesta depende de una palabra exacta.
+- **Híbrida:** RRF combina ambos rankings y mejora a cada uno por separado (MRR 0,90), pero el cambio decisivo es el *reranking*.
+- **Cascada:** el cross-encoder lee pregunta y párrafo juntos y reordena los 20 primeros candidatos: el chunk correcto queda primero en el 94,6 % de los casos. Partir de BM25 o de la híbrida da el mismo resultado, así que se elige **BM25 → *reranking***, más simple y sin índice denso (62 ms por consulta).
+- **Umbral de relevancia:** la puntuación top-1 del cross-encoder separa bien los tipos de pregunta (medianas: *internal* +6,0, *external* −4,7, *unanswerable* −3,9). Con umbral 0 se descartan 21 de 23 preguntas sin respuesta y 19 de 22 *external*, y solo se pierden 2 *internal*. Con BM25 no hay umbral útil: las *external* puntúan tan alto como las *internal*.
+
+**RAG** (recuperador BM25 → *reranking*, prompt `rag.md`, salida en texto):
+
+| Propuesta | EM | F1 | EM con resp. | EM internal | EM external | EM unanswerable | F1 abst. | Cobertura | `em_given_hit` | `answer_in_context` | Llamadas LLM | Tokens entrada | Tiempo total (s) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| RAG · k = 1 | 0,611 | 0,675 | 0,582 | 0,696 | 0,000 | 0,783 | 0,486 | 0,675 | 0,736 | 0,972 | 1,00 | 357 | 1,28 |
+| RAG · k = 3 | 0,567 | 0,638 | 0,507 | 0,607 | 0,000 | 0,913 | 0,488 | 0,599 | 0,618 | 0,936 | 1,00 | 733 | 1,83 |
+| RAG · k = 3 · umbral 0 | 0,573 | 0,639 | 0,507 | 0,607 | 0,000 | 0,957 | 0,500 | 0,586 | 0,618 | 0,935 | 0,73 | 532 | 0,40* |
+| RAG · k = 1 · umbral 0 | 0,637 | 0,696 | 0,582 | 0,696 | 0,000 | 0,957 | 0,557 | 0,643 | 0,736 | 0,970 | 0,73 | 258 | 0,83 |
+| RAG · k = 1 · umbral 0 · **llama3.2 3B** | 0,656 | 0,730 | 0,612 | 0,732 | 0,000 | 0,913 | **0,600** | **0,701** | 0,774 | 0,945 | 0,73 | 263 | 0,96 |
+| RAG · k = 1 · umbral 0 · **qwen2.5 7B** | **0,669** | **0,741** | **0,619** | **0,741** | 0,000 | 0,957 | 0,595 | 0,675 | **0,783** | 0,972 | 0,73 | 258 | 1,94 |
+
+\* Medida atípica: con las mismas llamadas y más tokens que k = 1 · umbral 0 no puede ser más rápida; los tiempos en el portátil varían con la carga del sistema, por lo que el coste se compara sobre todo con llamadas y tokens.
+
+**Con recuperación.**
+- **La recuperación resuelve el problema del conocimiento:** con el mismo modelo de 3B, el EM en las preguntas *internal* pasa de 0,089 a 0,696 (de 10 a 78 aciertos). Sin RAG el modelo no conocía los datos; con el párrafo delante, solo tiene que extraerlos.
+- **Más contexto empeora la respuesta:** con k = 3 el chunk correcto está presente más a menudo (Hit@3 0,98 frente a 0,95), pero `em_given_hit` cae de 0,74 a 0,62. Los párrafos adicionales son parecidos pero no contienen la respuesta, y el modelo duda y se abstiene: lo hace en 19 preguntas teniendo el párrafo correcto, frente a 8 con k = 1. Además duplica los tokens de entrada. Con un recuperador que acierta en primera posición el 95 % de las veces, k = 1 es la mejor opción.
+- **El umbral filtra antes de generar:** con umbral 0, el 27 % de las preguntas se abstienen sin llamar al LLM. Se mantiene el EM con respuesta, se detectan 4 preguntas sin respuesta más (22 de 23) y se reducen en un 27 % las llamadas y en un 28 % los tokens de entrada. Es la mejor configuración con qwen2.5 3B (EM 0,637).
+- **Modelos con RAG:** las diferencias se reducen mucho respecto al escenario sin recuperación: 100, 103 y 105 aciertos de 157 para qwen2.5 3B, llama3.2 3B y qwen2.5 7B. Con el contexto disponible la tarea pasa a ser de extracción, que un modelo pequeño resuelve bien. El modelo de 7B es el mejor en calidad (EM 0,669, `em_given_hit` 0,78) pero tarda más del doble. llama3.2 3B queda muy cerca (EM 0,656) con el mismo coste que qwen2.5 3B, la mayor cobertura y el mejor F1 de abstención, aunque reformula algo más (`answer_in_context` 0,945).
+- **Dónde falla ahora el sistema:** con k = 1 la recuperación falla solo en 6 de 112 preguntas *internal* (`em_given_miss` = 0: sin el párrafo correcto nunca acierta). De los 28 fallos de generación con qwen2.5 3B, 15 son respuestas correctas que EM penaliza (`Pope Benedict XVI` frente a `Benedict XVI`, `25` frente a `Twenty-five`), 8 son abstenciones teniendo el párrafo y solo 5 son respuestas realmente incorrectas. `answer_in_context` ≈ 0,97 indica que el modelo extrae en lugar de inventar. Para medir la calidad real se añadirá una evaluación con LLM-as-a-judge.
+- **Preguntas *external*:** EM 0 en todas las configuraciones, como es de esperar: la colección no contiene la respuesta y el umbral hace que el sistema se abstenga. Es el hueco que cubre el agente con búsqueda web.
+
+TODO: agente, LLM-as-a-judge y justificación del enfoque elegido con la evaluación final en test.
